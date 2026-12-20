@@ -1376,4 +1376,178 @@ article {
         width: 100%;
         height: 250px;
     }
+}                  
+/* <------------about page responsive */
+
+/* ABOUT US RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 850px) {
+
+    .ABOUT-US {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .ABOUT-US .row {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .about-col {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .about-col h1 {
+        font-size: 27px;
+    }
+
+    .about-col p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .home-img1 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .crousal-content {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .cslider {
+        width: 100%;
+        overflow: hidden;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 550px) {
+
+    .ABOUT-US {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .ABOUT-US .row {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-col {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-col h6 {
+        font-size: 14px;
+    }
+
+    .about-col h1 {
+        font-size: 24px;
+        line-height: 1.3;
+        margin: 10px 0;
+    }
+
+    .about-col p {
+        font-size: 13px;
+        line-height: 1.7;
+        text-align: justify;
+    }
+
+    .about-col p br {
+        display: none;
+    }
+
+    .reb-btn {
+        display: inline-block;
+        margin: 10px auto;
+    }
+
+    .home-img1 {
+        width: 100%;
+    }
+
+    .home-img1 img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 5px;
+    }
+
+
+    /* OUR CAMPUS */
+
+    .crousal-content {
+        width: 100%;
+        padding: 15px 0;
+        overflow: hidden;
+    }
+
+    .crousal-head {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .crousal-head h1 {
+        font-size: 25px;
+    }
+
+    .crousal-head p {
+        font-size: 13px;
+    }
+
+    .cslider {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slide-track {
+        display: flex;
+        width: max-content;
+    }
+
+    .slide {
+        flex-shrink: 0;
+        width: 220px;
+        margin: 0 8px;
+    }
+
+    .slide .img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+
+    .about-col h1 {
+        font-size: 21px;
+    }
+
+    .about-col p {
+        font-size: 12px;
+    }
+
+    .slide {
+        width: 190px;
+    }
+
+    .slide .img {
+        height: 140px;
+    }
 }
